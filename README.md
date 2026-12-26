@@ -101,6 +101,7 @@ active_protections
 -->
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22 now
+- (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a serial port is used twice
 
 ### 1.0.0 (2026-04-08)
 * (DpunktS) add delta_cell_voltage

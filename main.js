@@ -3,6 +3,7 @@
 const { SerialPort } = require('serialport');
 const net = require('node:net');
 const utils = require('@iobroker/adapter-core');
+const { registerUsedResource } = require('./lib/usedResources');
 
 class SeplosV3Sniffer extends utils.Adapter {
     constructor(options = {}) {
@@ -101,6 +102,10 @@ class SeplosV3Sniffer extends utils.Adapter {
             this.serialPort = new SerialPort({
                 path: serialAdapter,
                 baudRate: 19200,
+            });
+
+            this.serialPort.on('open', () => {
+                registerUsedResource(this, 'serialPort', { port: serialAdapter, baudRate: 19200 }).catch(() => {});
             });
 
             this.serialPort.on('data', data => {
