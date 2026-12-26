@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "seplos-v3-sniffer",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "news": {
+      "1.0.1": {
+        "en": "Adapter requires node.js >= 22 now",
+        "de": "Adapter benötigt jetzt node.js >= 22",
+        "ru": "Теперь для адаптера требуется файл node.js >= 22",
+        "pt": "O adaptador exige node.js >= 2",
+        "nl": "Voor de adapter is nu node.js >= 22 nodig",
+        "fr": "Adapter nécessite node.js >= 22",
+        "it": "Adapter richiede node.js =2 ora",
+        "es": "El adaptador necesita node.js >= 22 ahora",
+        "pl": "Adapter wymaga teraz node.js >= 22",
+        "uk": "Адаптер вимагає node.js >= 22 зараз",
+        "zh-cn": "适配器现在需要 node.js >= 22"
+      },
       "1.0.0": {
         "en": "add delta_cell_voltage",
         "de": "delta cell spannung hinzufügen",
@@ -80,19 +93,6 @@
         "pl": "adapter- dev 1.0.1 > 1.3.0",
         "uk": "адаптер-dev 1.0.1 > 1.3.0",
         "zh-cn": "适配器-dev 1.0.1 > 1.3.0"
-      },
-      "0.0.5": {
-        "en": "connections status added",
-        "de": "verbindung status hinzugefügt",
-        "ru": "статус соединения добавлен",
-        "pt": "status de conexões adicionado",
-        "nl": "verbindingsstatus toegevoegd",
-        "fr": "état des connexions ajouté",
-        "it": "stato delle connessioni aggiunto",
-        "es": "estado de conexión añadido",
-        "pl": "dodano status połączeń",
-        "uk": "додано статус підключень",
-        "zh-cn": "连接状态已添加"
       }
     },
     "titleLang": {
